@@ -41,7 +41,7 @@ Git | GitHub | REST APIs | Responsive Design | API Integration
 
 **B.Tech - Computer Science Engineering <br>
 Sushila Devi Bansal College of Technology, Indore  
-CGPA:
+CGPA: 6.5
   (2023 - 2027)**
 
 ---
